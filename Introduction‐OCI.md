@@ -1,4 +1,4 @@
-# What is oci?
-## Created an account on GitHub
-created a repository named oci-cloud-dec26
-created a wiki
+# What is OCI?
+Created an account on GitHub
+Created a repository named oci-cloud-dec26
+Created a wiki
